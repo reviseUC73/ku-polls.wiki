@@ -13,3 +13,15 @@ selected poll question.  Results persist across restarts of the application.
 4. After voting, a visitor can see the total votes for each choice on a poll question.
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface
+
+## Task
+
+## Evaluation Criteria
+
+1. During the voting period, the web application can display a list of available polls.
+2. Voting polls are available.
+3. The navigation links function properly.
+4. All of the test cases pass.
+5. Admin can change the questions and options on polls.
+
+## Retrospective Summary
