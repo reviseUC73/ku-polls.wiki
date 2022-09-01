@@ -1,5 +1,9 @@
 Project documents  for the Ku polls web application  projects.
 
-* [[Vision Stament]] - link tb another wiki page 
+* [[Vision Stament]] <br>
 
-* [[Requirements]] 
+* [[Requirements]] <br>
+
+* [[Development Plan]] <br>
+
+* [[teration 1 Plan]] <br>
