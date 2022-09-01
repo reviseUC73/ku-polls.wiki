@@ -1,26 +1,8 @@
-> **TODO**: 
-> Write the requirements as a numbered list, based on these sources of information:
-> - class discussion of the assignment
-> - the example Vision Statement
-> - the example Software Development Plan
->
-> Many projects write functional requirements as *User Stories* or *Use Cases*.
-> For this project, just write them as a list.
->
-Characteristics of good requirements are:
-
-* Clear
-* Consistent
-* Complete
-* Feasible
-* Unambiguous
-* Singular (one requirement is one thing)
-* Testable
-* Written in complete sentences with grammatically correct English!
-
-"Clear" and "unambiguous" imply that requirements should be precise.
-
-Things to avoid:
-
-* Avoid writing implementation details as requirements.
-* Don't invent your own requirements, unless you are the customer.
+1. Applications will have multiple-choice questions. enables the user to pick a response from a list of options.
+2. Users can view polls that they have previously submitted.
+3.Throughout the allotted time period, users have the option to change their responses whenever they want.
+4. Users can select the polling interval.
+5. Once the closing time has passed, the user no longer has the ability to change the response.
+6. Users are not allowed to view polls prior to the scheduled date.
+7. Even after the time has passed, users can still view polls.
+8. The poll generator can produce forms with an unlimited number of poll questions and responses.
