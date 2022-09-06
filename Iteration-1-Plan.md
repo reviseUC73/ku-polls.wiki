@@ -21,8 +21,11 @@ Create a task board on Github for this iteration, and enter tasks.
 Create a polls application with Question and Choice model classes (Tutorial part 2).
 Design the UI and navigation.
 home page (index) displays a list of poll questions with links to each question
+
 question detail page displays poll question and list of choices with a way of selecting a choice
+
 results page displays vote totals for a particular question, with navigation links
+
 Implement the view for home page and start of question detail page (Tutorial part 3)
 Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
 Write Unit Tests (Tutorial part 5)
