@@ -22,9 +22,9 @@ Another objective is to externalize configuration data for security and portabil
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/GToidZ/projects/4/views/5?layout=table).
 1. Add attribute of Question 
-  - "end_date" attribute that is the ending date for voting.
-  - "is_published" returns True if current date is on or after question’s publication date
-  -  "can_vote" returns True if voting is allowed for this question
+  - `end_date` attribute that is the ending date for voting.
+  - `is_published` returns True if current date is on or after question’s publication date
+  -  `can_vote` returns True if voting is allowed for this question
 
 
 
