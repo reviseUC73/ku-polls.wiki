@@ -15,9 +15,9 @@ Another objective is to externalize configuration data for security and portabil
 6. For increased security, separate configuration data from code.
 
 ## Milestone
-
-
-
+- There is a deadline for each poll. After the deadline, voting is not permitted.
+- From any page, the user can easily return to the polls list. does not require the "Back" button on the browser.
+- Administrators can edit polls choices and modify ending dates. 
 
 ## Tasks
 All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/GToidZ/projects/4/views/5?layout=table).
@@ -34,7 +34,10 @@ All tasks should be recorded on [Task Board for Iteration 2](https://github.com/
 
 
 ## Evaluation Criteria
-
+- Website have nice interface to use more than old.
+- User can see the result without voting.
+- In poll it can set expiration date of poll.
+- Your program passes all unit tests.
 
 
 
