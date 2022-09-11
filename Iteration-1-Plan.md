@@ -44,3 +44,4 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 5. Admin can change the questions and options on polls.
 
 ## Retrospective Summary
+For iteration 1, we have successfully created a web page and it can run successfully on Django platform, using html python css to create web page and practice using multiple languages to work together.
