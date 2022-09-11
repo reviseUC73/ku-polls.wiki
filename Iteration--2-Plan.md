@@ -20,7 +20,7 @@ Another objective is to externalize configuration data for security and portabil
 - Administrators can edit polls choices and modify ending dates. 
 
 ## Tasks
-All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/GToidZ/projects/4/views/5?layout=table).
+All tasks should be recorded on [Task Board for Iteration 2](https://github.com/users/reviseUC73/projects/3/views/5?filterQuery=iteration%3A2).
 1. Add attribute of Question 
   - `end_date` attribute that is the ending date for voting.
   - `is_published` returns True if current date is on or after question’s publication date
