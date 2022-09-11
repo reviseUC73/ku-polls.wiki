@@ -25,9 +25,12 @@ All tasks should be recorded on [Task Board for Iteration 2](https://github.com/
   - `end_date` attribute that is the ending date for voting.
   - `is_published` returns True if current date is on or after question’s publication date
   -  `can_vote` returns True if voting is allowed for this question
-
-
-
+2. Create Unitest for test the above mentioned attribute
+3. When user come in to website , bring user to (http://localhost:port/polls/)
+4. Allow visitor to view results without voting
+5. Improve navigation between pages
+6. Externalize configuration data.
+7. Add correctly-formatted docstring comments to the models and views
 
 
 ## Evaluation Criteria
