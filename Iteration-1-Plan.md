@@ -14,6 +14,10 @@ selected poll question.  Results persist across restarts of the application.
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface
 
+## Milestone
+1. The application shows a list of open polls and lets users vote on each one.
+2. The application displays the total "votes" for each option in a poll. Results endure restarts
+
 # Tasks
 All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
 
@@ -34,6 +38,7 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 7. Add CSS styling (Tutorial part 6)
 8. Add at least 2 interesting questions to the application, and delete the stupid "What's up?" question.
    * No trivial or boring questions like *"What's your favorite color?", "What is today?"*.
+
 
 ## Evaluation Criteria
 
