@@ -20,7 +20,7 @@ All tasks should be recorded on [Task Board for Iteration](https://github.com/us
 4. Redirect for users after you use the login and logout system.
 5. Write a unit test for features that you add to this iteration3
 
-##Acceptance Criteria
+## Acceptance Criteria
 1. Users can able to log in and logout
 2. Voting must log in before he can vote.
 3. In voting users can vote only one time per poll.
